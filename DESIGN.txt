@@ -1,0 +1,35 @@
+
+menu keys, keys, universal keys, menu, action, configurable
+--------------------
+
+- Sequential Hotkeys
+       L + A --> w: executes some command X: toggle focus hierarchy for example
+       L + A --> f: executes some command Y: toggle desktop-view without applications
+       L + A --> p: executes some command Z: toggle discord 
+       L + A --> }: executes some command W: toggle browser
+       L + A --> O --> E: executes some command: save text to some file specified 
+
+(looks like) you have to script the commands ( or have them built-in with sequential keys )
+since it's so individual, it should just be made easy to configure
+if linux mint apt are standardized then just grab whatever runs them depending on the version
+
+can customize to display whether you are in a menu or not
+can customize to display what you can pick
+can customize to 
+can customize to cancel a sequence by some other key ( universal cancel key or bounded cancel key for that particular menu key )
+
+Copy-and-Paste holster using Sequential Keys
+
+       CTRL + C --> 1: copies to var1
+       CTRL + V --> 1: pastes from var1
+       CTRL + C --> 2: copies to var2
+       CTRL + V --> 2: pastes from var2
+       .
+       .
+       CTRL + C --> 9: copies to var9
+       CTRL + V --> 9: pastes from var9
+
+Meta-features on Sequential Keys
+Flat Menu for any menu key ( 1, 2, 3, . . . 9 ) or bind ( 1 <-> q, 2 <--> w, . . . . 9 <--> | )
+  ( obviously out of bounds either cancels or does nothing ( stays in menu ) )
+Organic Hand Position feature for sequential keys
